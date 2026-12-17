@@ -1,0 +1,6 @@
+{
+  "name": "SAKNIL — A Little World Made of Memories",
+  "description": "An interactive birthday adventure created with love for Sakshi by Punil — 19 December.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
